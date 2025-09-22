@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: black;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.menu {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    background-color: chocolate;
+    padding: 40px;
+    margin-top: 10%;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.teclas {   
+    padding: 50px;
+}
+
+.botao {
+    padding: 20px 100px;
+    margin-top: 1rem;
+}
+
+.numeroFuncoes {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.botaoFuncao {
+    display: flex;
+    flex-direction: column;
+    width: 7rem;
+    height: 2rem;
+    margin-top: 0.3rem;
+}
